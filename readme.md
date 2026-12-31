@@ -6,7 +6,7 @@ can't say the same thing for smaller files, tiny files can actually grow with th
 
 ### commands
 ```bash
-# with debug symbols + human readable header
+# with debug symbols + human readable headers
 make debug
 # build
 make build
