@@ -1,0 +1,11 @@
+[package]
+name = "huffman"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+
+[[bin]]
+name = "huffman"
+path = "src/main.rs"
