@@ -4,7 +4,8 @@ use std::{ collections::HashMap,
             env,
             ffi::OsString,
             fs::{ self,
-                    OpenOptions, },
+                    OpenOptions, 
+                    File, },
             io::{ BufWriter,
                         Write, },
             path::{ Path,
@@ -619,7 +620,7 @@ main() -> Result<()> {
                                 header_codes,
                                     bit_count);
 
-            let output_file: fs::File =
+            let output_file: File =
                 OpenOptions::new()
                             .create(true)
                             .write(true)
@@ -713,7 +714,7 @@ main() -> Result<()> {
                                   .map_err(|e|
                                         anyhow!("decoding err, {}",
                                                                 e))?;
-            let output_file: fs::File =
+            let output_file: File =
                 OpenOptions::new()
                             .create(true)
                             .write(true)
