@@ -1,0 +1,17 @@
+# huffman coder in rust
+
+this implementation is able to shrink files by about 25% to 50%
+
+can't say the same thing for smaller files, tiny files can actually grow with the header overhead
+
+### commands
+```bash
+# with debug symbols + human readable header
+make debug
+# build
+make build
+# run tests
+make test
+# clean
+make clean
+```
