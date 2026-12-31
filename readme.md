@@ -15,3 +15,14 @@ make test
 # clean
 make clean
 ```
+
+### usage
+```bash
+# generate an encoded file .huffman
+huffman encode file.txt ./
+# or create a sibling file
+huffman encode file.txt
+# decode a file
+huffman decode file.txt.huffman ./decoded/
+huffman decode file.txt.huffman
+```
